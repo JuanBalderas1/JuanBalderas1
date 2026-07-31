@@ -1,5 +1,4 @@
 ## Hello, I'm Juan Balderas! 👋
-(He/Him)
 
 - 💻 I've been coding in Python and Go for about a year, with a sprinkling of experience with XML and Linux in between.
 - 🖋️ I'm the current head of the Chimera Project series.
